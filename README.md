@@ -1,7 +1,8 @@
-# New lower bounds for graphs of girth 8 to 12
+# New lower bounds for graphs of girth 6 and 8 to 12
 
 Explicit graphs with no short cycles and more edges than the previously known lower bounds for ex(n; {C3, ..., C(g-1)}), the largest number of edges in an n-vertex graph of girth at least g.
 
+- [`girth6/`](girth6): girth 6, orders n = 186..194
 - [`girth8/`](girth8): girth 8, orders n = 177..200
 - [`girth9/`](girth9): girth 9
 - [`girth10/`](girth10): girth 10
