@@ -1,10 +1,12 @@
-# New lower bounds for graphs of girth 8, 9 and 10
+# New lower bounds for graphs of girth 8 to 12
 
 Explicit graphs with no short cycles and more edges than the previously known lower bounds for ex(n; {C3, ..., C(g-1)}), the largest number of edges in an n-vertex graph of girth at least g.
 
 - [`girth8/`](girth8): girth 8, orders n = 177..200
 - [`girth9/`](girth9): girth 9
 - [`girth10/`](girth10): girth 10
+- [`girth11/`](girth11): girth 11
+- [`girth12/`](girth12): girth 12
 
 Each folder has its own README (table of previous vs new values, with sources), the graphs in graph6 format, and a standard-library `verify.py` that checks vertex count, edge count and girth for every graph.
 
